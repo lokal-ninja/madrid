@@ -1,5 +1,5 @@
 ---
-title: "Miramira"
+title: "miramira"
 url: /madrid/miramira-calle-preciados/
-shop: general
+shop: joyería
 ---

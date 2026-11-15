@@ -1,5 +1,5 @@
 ---
-title: "miramira"
+title: "Miramira"
 url: /madrid/miramira/
-shop: joyería
+shop: general
 ---
