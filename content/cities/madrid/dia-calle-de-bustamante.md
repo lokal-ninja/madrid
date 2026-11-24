@@ -1,5 +1,5 @@
 ---
 title: "Dia"
-url: /getafe/dia-calle-buenavista/
+url: /madrid/dia-calle-de-bustamante/
 shop: supermercado
 ---
